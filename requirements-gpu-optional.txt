@@ -1,0 +1,5 @@
+# Install only on machines with compatible drivers/hardware.
+torch
+cupy-cuda12x
+taichi
+pyopencl
